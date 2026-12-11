@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Букеты из атласных лент — Diana | Волгодонск</title>
+<style>
+  :root{
+    --pink:#e91e63; --dark:#2b0a1a; --dark2:#3d1226; --light:#fff5f8; --gold:#f6c453;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',Arial,sans-serif;background:var(--light);color:var(--dark);line-height:1.6}
+  header{background:linear-gradient(135deg,var(--dark),var(--dark2));color:#fff;padding:28px 20px;text-align:center}
+  header h1{font-size:2em;letter-spacing:3px;color:var(--gold)}
+  header p{opacity:.85;margin-top:6px}
+  .hero{max-width:900px;margin:0 auto;padding:30px 20px;text-align:center}
+  .hero h2{font-size:1.6em;margin-bottom:12px}
+  .badge{display:inline-block;background:var(--pink);color:#fff;border-radius:20px;padding:4px 16px;font-size:.9em;margin-bottom:14px}
+  .btn{display:inline-block;background:var(--pink);color:#fff;border:none;padding:12px 26px;border-radius:30px;font-size:1em;cursor:pointer;text-decoration:none;margin:6px 6px 0 0;transition:.2s}
+  .btn:hover{filter:brightness(1.1)}
+  .btn.ghost{background:transparent;color:var(--pink);border:2px solid var(--pink)}
+  section{max-width:900px;margin:0 auto;padding:34px 20px}
+  section h2{font-size:1.5em;margin-bottom:6px;border-left:5px solid var(--pink);padding-left:12px}
+  section .sub{color:#7a5560;margin-bottom:18px}
+  .card{background:#fff;border-radius:16px;box-shadow:0 4px 18px rgba(43,10,26,.08);padding:22px}
+  .field{margin-bottom:14px}
+  label{display:block;font-weight:600;margin-bottom:5px}
+  select,input,textarea{width:100%;padding:11px;border:1px solid #e7c3d1;border-radius:10px;font-size:1em;background:#fff}
+  .pricebox{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0}
+  .pricebox div{flex:1;min-width:140px;background:#fdf0f4;border-radius:12px;padding:12px;text-align:center}
+  .pricebox b{display:block;font-size:1.3em;color:var(--pink)}
+  table{width:100%;border-collapse:collapse;margin-top:12px}
+  th,td{padding:10px;border-bottom:1px solid #f3dbe3;text-align:center}
+  th{background:#fbe4ec}
+  .warn{background:#fff8e1;border-left:4px solid var(--gold);padding:14px;border-radius:10px;margin-top:14px}
+  .steps li{margin:10px 0 10px 18px}
+  .review{background:#fff;border-radius:12px;padding:14px;margin-top:12px;box-shadow:0 2px 8px rgba(43,10,26,.06)}
+  .review b{color:var(--pink)}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:16px}
+  .ph{border-radius:14px;overflow:hidden;box-shadow:0 3px 12px rgba(43,10,26,.12)}
+  .ph .img{height:170px;display:flex;align-items:center;justify-content:center;font-size:3em;color:#fff}
+  .ph .cap{padding:10px 12px;background:#fff;font-size:.92em}
+  .g1{background:linear-gradient(135deg,#d32f2f,#7b1fa2)}
+  .g2{background:linear-gradient(135deg,#1976d2,#26c6da)}
+  .g3{background:linear-gradient(135deg,#8e24aa,#f48fb1)}
+  .g4{background:linear-gradient(135deg,#6d4c41,#d7ccc8)}
+  .g5{background:linear-gradient(135deg,#5e35b1,#ffb74d)}
+  .g6{background:linear-gradient(135deg,#880e4f,#e57373)}
+  footer{background:var(--dark);color:#fff;text-align:center;padding:26px 20px;margin-top:30px}
+  footer p{opacity:.85;margin:6px 0}
+  footer .btn{background:var(--pink)}
+  footer .btn.ghost{color:#fff;border-color:#fff}
+  .ok{color:#2e7d32;font-weight:600;margin-top:8px}
+  @media(max-width:600px){header h1{font-size:1.5em}}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>DIANA</h1>
+  <p>букеты из атласных лент · Волгодонск</p>
+</header>
+
+<div class="hero">
+  <span class="badge">Ручная работа</span>
+  <h2>Добро пожаловать</h2>
+  <p>Меня зовут Диана. Я создаю букеты из атласных лент — красивый и долговечный подарок, который будет радовать вас.</p>
+  <p style="margin-top:16px">
+    <a class="btn" href="MAX_LINK" target="_blank">Написать в MAX 💬</a>
+    <a class="btn ghost" href="VK_LINK" target="_blank">Мы во ВКонтакте 🖤</a>
+    <br>
+    <a class="btn ghost" href="#constructor">Собрать букет ↓</a>
+  </p>
+</div>
+
+<section id="constructor">
+  <h2>Конструктор букета</h2>
+  <p class="sub">Выберите цвет, количество роз и обёртку — цена и срок посчитаются сразу</p>
+  <div class="card">
+    <div class="field">
+      <label for="color">Цвет роз:</label>
+      <select id="color">
+        <option>Красный</option><option>Розовый</option><option>Белый</option>
+        <option>Голубой</option><option>Фиолетовый</option><option>Бордовый</option>
+        <option>Сиреневый</option><option>Бирюзовый</option><option>Жёлтый</option>
+        <option>Зелёный</option><option>Оранжевый</option><option>Чёрный</option>
+        <option>Разноцветный</option><option>Другой</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="count">Количество роз:</label>
+      <select id="count">
+        <option value="1">1</option><option value="3">3</option><option value="5">5</option>
+        <option value="9">9</option><option value="15">15</option><option value="19" selected>19</option>
+        <option value="25">25</option><option value="31">31</option><option value="39">39</option>
+        <option value="51">51</option><option value="75">75</option><option value="101">101</option>
+        <option value="151">151</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="wrap">Обёртка:</label>
+      <select id="wrap">
+        <option>Классическая</option><option>Золотая</option><option>Чёрная премиум</option>
+        <option>Красная</option><option>Крафт с надписями</option><option>Газетная</option>
+        <option>Лавандовая</option><option>Корзина</option>
+      </select>
+    </div>
+    <div class="pricebox">
+      <div>Стоимость букета:<b id="price">1 330 ₽</b></div>
+      <div>Предоплата 50%:<b id="prepay">665 ₽</b></div>
+      <div>Изготовление:<b id="days">2–3 дня</b></div>
+    </div>
+    <div class="field"><label for="name">Ваше имя:</label><input id="name" placeholder="Как к вам обращаться"></div>
+    <div class="field"><label for="phone">Телефон или мессенджер:</label><input id="phone" placeholder="Номер телефона или ник в мессенджере"></div>
+    <div class="field"><label for="wishes">Пожелания (необязательно):</label><textarea id="wishes" rows="3" placeholder="Например: добавить бусины, ленту с надписью…"></textarea></div>
+    <button class="btn" id="copyBtn">Скопировать заказ</button>
+    <a class="btn" href="MAX_LINK" target="_blank">Написать в MAX 💬</a>
+    <p class="ok" id="copyOk" style="display:none">Заявка скопирована ✅</p>
+    <p class="sub" style="margin-top:10px">Скопированный текст заявки отправьте Диане в личные сообщения, в группу ВКонтакте или в чат MAX.</p>
+  </div>
+</section>
+
+<section id="prices">
+  <h2>Цены и сроки</h2>
+  <p class="sub">1 роза — 70 ₽. Количество дней — примерное</p>
+  <div class="card">
+    <table>
+      <tr><th>Роз в букете</th><th>Цена</th><th>Изготовление</th></tr>
+      <tr><td>1</td><td>70 ₽</td><td>1–2 дня</td></tr>
+      <tr><td>3</td><td>210 ₽</td><td>1–2 дня</td></tr>
+      <tr><td>5</td><td>350 ₽</td><td>1–2 дня</td></tr>
+      <tr><td>9</td><td>630 ₽</td><td>1–2 дня</td></tr>
+      <tr><td>15</td><td>1 050 ₽</td><td>1–2 дня</td></tr>
+      <tr><td>19</td><td>1 330 ₽</td><td>2–3 дня</td></tr>
+      <tr><td>25</td><td>1 750 ₽</td><td>2–4 дня</td></tr>
+      <tr><td>31</td><td>2 170 ₽</td><td>3–4 дня</td></tr>
+      <tr><td>39</td><td>2 730 ₽</td><td>3–5 дней</td></tr>
+      <tr><td>51</td><td>3 570 ₽</td><td>5–6 дней</td></tr>
+      <tr><td>75</td><td>5 250 ₽</td><td>7–9 дней</td></tr>
+      <tr><td>101</td><td>7 070 ₽</td><td>9–13 дней</td></tr>
+      <tr><td>151</td><td>10 570 ₽</td><td>13–16 дней</td></tr>
+    </table>
+    <p class="sub" style="margin-top:12px">Срок изготовления зависит от количества роз и уточняется при заказе.</p>
+  </div>
+</section>
+
+<section id="payment">
+  <h2>Оплата</h2>
+  <div class="card">
+    <p><b>Заказ принимается только по предоплате 50%</b></p>
+    <div class="warn">💳 Перевод на Сбербанк по номеру телефона: <b>+7 909 403-97-29</b><br>
+    Остаток стоимости — при получении букета. После перевода пришлите, пожалуйста, скрин чека в чат MAX или в сообщения группы ВКонтакте — так я сразу подтвержу заказ.</div>
+  </div>
+</section>
+
+<section id="howto">
+  <h2>Как заказать</h2>
+  <div class="card">
+    <ol class="steps">
+      <li><b>Выбираете букет</b> — цвет, количество роз и обёртку — в конструкторе выше или по фото из галереи.</li>
+      <li><b>Отправляете заявку</b> — скопированный текст в личные сообщения, в группу ВКонтакте или в чат MAX. Заказ подтверждается после связи.</li>
+      <li><b>Вносите предоплату 50%</b> — перевод на Сбербанк: +7 909 403-97-29.</li>
+      <li><b>Получаете букет</b> — самовывоз или доставка курьером по г. Волгодонску. Доставка в другие города обсуждается отдельно.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="reviews">
+  <h2>Отзывы</h2>
+  <p class="sub">Купили букет? Расскажите, как он вам — можно с фотографией. Отзывы я публикую на этой странице и в группе ВКонтакте.</p>
+  <div class="card">
+    <p id="noReviews">Пока отзывов нет — будьте первым! 💐</p>
+    <div id="reviewList"></div>
+    <h3 style="margin:18px 0 10px">Оставить отзыв</h3>
+    <div class="field"><label for="rName">Ваше имя</label><input id="rName" placeholder="Имя"></div>
+    <div class="field"><label for="rText">Ваш отзыв</label><textarea id="rText" rows="4" placeholder="Какой букет заказали, как всё прошло…"></textarea></div>
+    <div class="field"><label for="rPhoto">Фото букета (необязательно)</label><input type="file" id="rPhoto" accept="image/*"></div>
+    <button class="btn ghost" id="clearPhoto" style="display:none">Убрать фото</button>
+    <button class="btn" id="sendReview">Отправить отзыв ✍️</button>
+    <p class="ok" id="revOk" style="display:none">Текст отзыва скопирован ✅ Вставьте его в чат MAX и прикрепите туда же фото.</p>
+    <p class="sub" style="margin-top:10px">Текст отзыва скопируется автоматически — останется вставить его в чат MAX и прикрепить туда же фото. Отзыв появится на сайте после того, как я его опубликую.</p>
+  </div>
+</section>
+
+<section id="works">
+  <h2>Мои работы</h2>
+  <p class="sub">Ручная работа · любой цвет на заказ · больше фото — в моей группе ВКонтакте</p>
+  <div class="gallery">
+    <div class="ph"><div class="img g1">🌹🧸</div><div class="cap">Красный букет с медвежонком</div></div>
+    <div class="ph"><div class="img g1">🌹</div><div class="cap">Красные розы — крупный план</div></div>
+    <div class="ph"><div class="img g6">🌹</div><div class="cap">Красный букет — вид сверху</div></div>
+    <div class="ph"><div class="img g2">💙🧸</div><div class="cap">Голубой букет с медвежонком</div></div>
+    <div class="ph"><div class="img g2">💙</div><div class="cap">Голубые розы — крупный план</div></div>
+    <div class="ph"><div class="img g4">💙📰</div><div class="cap">Голубой букет в газетной обёртке</div></div>
+    <div class="ph"><div class="img g4">🤍</div><div class="cap">Белый букет в крафте с надписями</div></div>
+    <div class="ph"><div class="img g4">🤍</div><div class="cap">Белые розы — крупный план</div></div>
+    <div class="ph"><div class="img g3">💜🧸</div><div class="cap">Фиолетовый букет с медвежонком</div></div>
+    <div class="ph"><div class="img g3">💜</div><div class="cap">Фиолетовый букет в лавандовой обёртке</div></div>
+    <div class="ph"><div class="img g5">🦋</div><div class="cap">Фиолетовый букет с бабочкой</div></div>
+    <div class="ph"><div class="img g6">🧺</div><div class="cap">Бордовые розы в корзине</div></div>
+  </div>
+</section>
+
+<footer>
+  <h2 style="color:var(--gold);border:none">DIANA</h2>
+  <p>Букеты из атласных лент · ручная работа</p>
+  <p>г. Волгодонск · предоплата 50% · Сбербанк: +7 909 403-97-29</p>
+  <p style="margin-top:12px">
+    <a class="btn" href="MAX_LINK" target="_blank">Написать в MAX 💬</a>
+    <a class="btn ghost" href="VK_LINK" target="_blank">ВКонтакте 🖤</a>
+  </p>
+</footer>
+
+<script>
+// ВАЖНО: замените MAX_LINK и VK_LINK на свои реальные ссылки
+document.querySelectorAll('a[href="MAX_LINK"]').forEach(a=>a.href='https://max.ru/');
+document.querySelectorAll('a[href="VK_LINK"]').forEach(a=>a.href='https://vk.com/');
+
+const DUR = {1:'1–2 дня',3:'1–2 дня',5:'1–2 дня',9:'1–2 дня',15:'1–2 дня',19:'2–3 дня',
+  25:'2–4 дня',31:'3–4 дня',39:'3–5 дней',51:'5–6 дней',75:'7–9 дней',101:'9–13 дней',151:'13–16 дней'};
+
+function fmt(n){return n.toLocaleString('ru-RU')+' ₽'}
+function recalc(){
+  const n=+document.getElementById('count').value;
+  document.getElementById('price').textContent=fmt(n*70);
+  document.getElementById('prepay').textContent=fmt(n*35);
+  document.getElementById('days').textContent=DUR[n];
+}
+document.getElementById('count').addEventListener('change',recalc);
+recalc();
+
+document.getElementById('copyBtn').addEventListener('click',()=>{
+  const t='Здравствуйте, Диана! Хочу заказать букет из атласных лент.\n'+
+    'Цвет роз: '+document.getElementById('color').value+'\n'+
+    'Количество роз: '+document.getElementById('count').value+'\n'+
+    'Обёртка: '+document.getElementById('wrap').value+'\n'+
+    'Стоимость: '+fmt(+document.getElementById('count').value*70)+' (предоплата 50%)\n'+
+    'Имя: '+document.getElementById('name').value+'\n'+
+    'Связь: '+document.getElementById('phone').value+
+    (document.getElementById('wishes').value?'\nПожелания: '+document.getElementById('wishes').value:'');
+  navigator.clipboard.writeText(t).then(()=>{
+    const o=document.getElementById('copyOk');o.style.display='block';setTimeout(()=>o.style.display='none',3000);
+  });
+});
+
+const photoInput=document.getElementById('rPhoto'),clearBtn=document.getElementById('clearPhoto');
+photoInput.addEventListener('change',()=>{clearBtn.style.display=photoInput.files.length?'inline-block':'none'});
+clearBtn.addEventListener('click',()=>{photoInput.value='';clearBtn.style.display='none'});
+
+document.getElementById('sendReview').addEventListener('click',()=>{
+  const name=document.getElementById('rName').value.trim(),
+        text=document.getElementById('rText').value.trim();
+  if(!name||!text){alert('Пожалуйста, заполните имя и текст отзыва');return}
+  const hasPhoto=photoInput.files.length>0;
+  const t='Отзыв о букете от '+name+':\n'+text+(hasPhoto?'\n(фото прилагаю)':'');
+  navigator.clipboard.writeText(t).then(()=>{
+    document.getElementById('revOk').style.display='block';
+    document.getElementById('rName').value='';document.getElementById('rText').value='';
+    photoInput.value='';clearBtn.style.display='none';
+    document.getElementById('noReviews').style.display='none';
+    const d=document.createElement('div');d.className='review';
+    d.innerHTML='<b>'+name+'</b><br>'+text.replace(/</g,'&lt;')+(hasPhoto?' <i>(фото — в чате MAX)</i>':'');
+    document.getElementById('reviewList').prepend(d);
+  });
+});
+</script>
+</body>
+</html>
